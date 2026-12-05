@@ -13,17 +13,6 @@ scoop install echo/<manifestname>
 ```
 
 ## Packages
-### natmap (migrated)
-This project is used to establish a TCP/UDP port mapping from an ISP NAT public address to local private address.
-
-[ScoopInstaller/Main#7481](https://github.com/ScoopInstaller/Main/issues/7481)
-
-~~scoop install echo/natmap~~
-
-```pwsh
-scoop install main/natmap
-```
-
 ### sctl
 Control your real browser and ScriptCat from the CLI, AI clients (MCP) and scripts: tabs, browser data, page automation, debugging, raw CDP, and userscript management — one cross-platform binary.
 
